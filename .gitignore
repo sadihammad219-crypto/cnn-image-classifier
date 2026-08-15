@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large datasets
+data/
+datasets/
+
+# Model files
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Logs
+logs/
+*.log

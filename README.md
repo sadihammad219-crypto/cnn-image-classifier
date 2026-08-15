@@ -51,10 +51,8 @@ CNN-Image-Classification/
 ├── .gitignore
 │
 ├── notebooks/
-│   └── CNN_Image_Classification.ipynb
-│
-└── results/
-    └── accuracy_loss.png
+   └── CNN_Image_Classification.ipynb
+
 ```
 
 ## Model Training
@@ -64,18 +62,17 @@ The model is trained using the training dataset and evaluated using validation/t
 The training process uses:
 
 * Optimizer: Adam
-* Loss Function: [Add your loss function]
+* Loss Function: sparse_categorical_crossentropy
 * Evaluation Metric: Accuracy
-* Epochs: [Add number of epochs]
+* Epochs: 6
 
 ## Results
 
 The model performance is evaluated using accuracy and loss curves.
 
-Training Accuracy: [Add your accuracy]
+Training Accuracy: 90.49%
 
-Validation Accuracy: [Add your validation accuracy]
-
+Validation Accuracy: 90.83%
 ## How to Run
 
 Clone the repository:
@@ -106,12 +103,12 @@ Run the notebook cells from top to bottom.
 
 ## Dataset
 
-The dataset used in this project is [Write your dataset name here].
+The dataset used in this project is Fashion Product Classification using Artificial Neural Network.
 
-Dataset Source: [Add dataset link here]
+Dataset Source: tensorflow.keras.datasets.fashion_mnist.load_data()
 
 ## Author
 
 Hammad Sadi
 
-GitHub: [Add your GitHub profile link]
+GitHub: https://github.com/sadihammad219-crypto/cnn-image-classifier.git
